@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SSH Guard",
+    "description": "Guarded SSH access to a remote development host: per-session rules, read-only mode, container confinement, and a tripwire against direct SSH bypass.",
+    "detail": "docs/DETAIL.md"
+  }
+}

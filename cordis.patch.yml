@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-ssh-guard
+      name: 'dsh-ssh-guard'
+      config: {}

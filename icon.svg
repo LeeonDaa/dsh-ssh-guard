@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SSH Guard shield with a terminal prompt">
+  <rect width="64" height="64" rx="14" fill="#0B1220"/>
+  <path d="M32 7.5 52 15v16.2C52 43.3 43.2 52.4 32 57 20.8 52.4 12 43.3 12 31.2V15Z" fill="#0F2430" stroke="#4FD1C5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22.5 25.5 29 32l-6.5 6.5" fill="none" stroke="#E6F7F5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="31" y="35.8" width="12.5" height="3.2" rx="1.6" fill="#E6F7F5"/>
+  <circle cx="48.5" cy="49" r="4" fill="#F6AD55"/>
+  <path d="M48.5 47v2.2" stroke="#0B1220" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="48.5" cy="51.2" r="0.9" fill="#0B1220"/>
+</svg>

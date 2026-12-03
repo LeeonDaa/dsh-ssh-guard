@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SSH 守卫",
+    "description": "为远程开发环境提供受控 SSH：按会话配置规则、只读模式、容器隔离，并拦截绕过守卫的直接 SSH 访问。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
