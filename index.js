@@ -49,10 +49,9 @@ export async function apply(ctx, rawConfig) {
     logger.warn?.(`dsh-ssh-guard: ${error instanceof GuardError ? error.message : String(error)}; guarded tools stay unavailable and direct SSH commands are blocked until the vault is repaired`)
   }
 
-  const agents = ctx.get('agents')
   const parentOfSession = (sessionId) => {
     try {
-      const agent = agents?.get?.(sessionId)
+      const agent = ctx.get('agents')?.get?.(sessionId)
       const parent = agent?.session?.header?.parentSession
       return typeof parent === 'string' && parent !== '' ? parent : undefined
     } catch {
