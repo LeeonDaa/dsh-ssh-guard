@@ -83,6 +83,7 @@ window.__ModuleLoader__.load({
         hostRequired: 'Host, user and workspace are required.',
         invalidPort: 'Port must be an integer between 1 and 65535.',
         removePolicy: 'Remove policy',
+        rulesCount: '{count} rule(s)',
       },
       zh: {
         button: 'SSH 守卫',
@@ -147,6 +148,7 @@ window.__ModuleLoader__.load({
         hostRequired: '主机、用户和工作目录都是必填项。',
         invalidPort: '端口必须是 1 到 65535 之间的整数。',
         removePolicy: '移除策略',
+        rulesCount: '{count} 条规则',
       },
     }
 
@@ -595,7 +597,7 @@ window.__ModuleLoader__.load({
         onChange: (event) => update({ rulesText: event.target.value }),
         spellCheck: false,
       }),
-      h('div', { className: 'dsh-sg-help' }, customRules.length === 0 ? t('noRules') : `${customRules.length} rule(s)`),
+      h('div', { className: 'dsh-sg-help' }, customRules.length === 0 ? t('noRules') : t('rulesCount').replace('{count}', String(customRules.length))),
 
       h('div', { className: 'dsh-sg-section-title' }, t('builtins')),
       h('p', { className: 'dsh-sg-section-help' }, t('builtinsHint')),
