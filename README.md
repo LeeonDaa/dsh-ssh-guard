@@ -40,7 +40,7 @@ SSH Guard 的重点相反：**不是让 agent 自由地远程开发，而是让�
 
 ## 安装
 
-要求 DeepSeek Harness `0.2.3-alpha.2` 到 `0.3.x`，Node.js 20+。远端建议 Linux；macOS 也可以，只要远端有 `sh`、`realpath` 和所选的容器 CLI。
+要求 DeepSeek Harness `0.2.3-alpha.2` 及以上、`0.3.0` 以下，Node.js 20+。远端建议 Linux；macOS 也可以，只要远端有 `sh`、`realpath` 和所选的容器 CLI。
 
 ```bash
 git clone https://github.com/LeeonDaa/dsh-ssh-guard.git
@@ -86,7 +86,7 @@ allow write ^src/
 - `action`：`exec`、`read`、`write`、`any`。
 - `pattern`：JavaScript 正则，匹配命令文本或路径；模式可以包含空格。
 - 优先级：内置拒绝 > 用户 deny > 用户 ask > 用户 allow > 内置 ask > 模式默认。
-- 路径牢笼独立于规则：越界写入即使命中 `ask` 也会被拒绝；`allow write` / `allow read` 可以显式放行工作目录外的路径，但 `/etc`、`/proc`、`/sys`、`/dev`、`/boot`、`/root` 以及密钥目录仍然由内置规则拦截。
+- 路径牢笼独立于规则：越界写入即使命中 `ask` 也会被拒绝；`allow write` / `allow read` 可以显式放行工作目录外的路径，但 `/etc`、`/proc`、`/sys`、`/dev`、`/boot`、`/root` 的写入仍被内置规则拦截，密钥目录的读写都仍被拦截。
 
 ### `ask` 与批准策略
 

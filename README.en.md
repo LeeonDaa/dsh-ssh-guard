@@ -37,7 +37,7 @@ Its four layers of behavior constraint:
 
 ## Install
 
-Requires DeepSeek Harness `0.2.3-alpha.2` through `0.3.x` and Node.js 20+. Linux remotes are recommended; macOS works when `sh`, `realpath` and the chosen container CLI are available.
+Requires DeepSeek Harness `0.2.3-alpha.2` or later, below `0.3.0`, and Node.js 20+. Linux remotes are recommended; macOS works when `sh`, `realpath` and the chosen container CLI are available.
 
 ```bash
 git clone https://github.com/LeeonDaa/dsh-ssh-guard.git
@@ -83,7 +83,7 @@ allow write ^src/
 - `action`: `exec`, `read`, `write`, or `any`.
 - `pattern`: a JavaScript regular expression matched against the command text or path; patterns may contain spaces.
 - Precedence: built-in denial > user deny > user ask > user allow > built-in ask > mode default.
-- The path jail is independent: an out-of-workspace write is denied even if an `ask` rule also matches. `allow write` / `allow read` can grant paths outside the workspace, but `/etc`, `/proc`, `/sys`, `/dev`, `/boot`, `/root` and credential directories remain built-in denials.
+- The path jail is independent: an out-of-workspace write is denied even if an `ask` rule also matches. `allow write` / `allow read` can grant paths outside the workspace, but writes under `/etc`, `/proc`, `/sys`, `/dev`, `/boot` and `/root` remain built-in denials, and credential directories remain denied for both reads and writes.
 
 ### `ask` and approval policy
 
